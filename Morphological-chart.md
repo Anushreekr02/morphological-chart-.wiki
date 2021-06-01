@@ -1,6 +1,6 @@
 |SI.NO|sub functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|-------------|------|------|------|------|
-  1   |sensing objects|proximity sensors       |ultrasonic sensors|photoelectric sensors |photo diodes |
+  1   |sensing objects|proximity sensors  ![Proximity sensors ](https://images.app.goo.gl/27bqJ4cNenMBJfxf8)     |ultrasonic sensors|photoelectric sensors |photo diodes |
 2   |movement|servo motor|brushless dc motor|stepper motor |PMDC motor|
 3   | chaging direction|wheel |robotic legs|slider|  |
 4   |obstacle indication|LED|buzzer|  |  |
