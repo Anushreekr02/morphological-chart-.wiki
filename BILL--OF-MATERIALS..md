@@ -1,3 +1,3 @@
-|SI.NO|part name|Material with which the part is made up of |Description about part|Quality required|
+|SI.NO|part name|Material with which the part is made up of |Description about part|Quantity required|
 |-----|---------|-------------------------------------------|----------------------|----------------|
-|1|Reservoir|Acrylic sheet|   |1|
+|1|ultrasonic sensor| --     | DC 5v |1|
