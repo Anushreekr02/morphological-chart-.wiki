@@ -24,22 +24,21 @@ Therefore we need 2.19Kgcm motor,which is equivalent to 30rpm motor
 
   |  SI NO|component|current drawn(mA)|quantity|Total current(mA)|
   |-------|---------|-----------------|--------|-----------------|
-  |1|BLDC motor|5000|4|20000|
-  |2|Servo motor|700|1|700|
-  |3|LED|20|3|60|
-  |4|Buzzer|40|1|40|
+  |1|Servo motor|700|4|2800|
+  |2|LED|20|3|60|
+  |3|Buzzer|40|1|40|
 
-24V 20000mA|5v 700mA
+5v 2900mA
 
 FOS=1.2
 
-24V 24000mA|5V 840mA
+5V 3480mA
 
 Power supply to the system = Batteriers
 
   for 3 hours
 
-24V  700Ah| 5V 2.45Ah
+ 5V 10.15Ah
 
 
 
