@@ -4,21 +4,21 @@ our bot is around 2Kg
  
 F=0.6*2=1.2N
 
-area =15cm*5cm
+area =16cm*10cm
 
-radius=4.88cm
+radius=7.1359
 
 Torque=F*D/2
 
-Torque=1.2*4.88
+Torque=1.2*7.1359
 
-Torque=5.856Kgcm
+Torque=8.563Kgcm
 
-we are using 4 motors for driving ,so dive the torque by 4
+we are using 4 motors for driving ,so divede the torque by 4
 
- so 5.856/4=1.464Kgcm
+ so 8.563/4=2.14Kgcm
 
-Therefore we need 1.464Kgcm motor
+Therefore we need 2.14Kgcm motor
 
  **BATTERY SIZING**
 
